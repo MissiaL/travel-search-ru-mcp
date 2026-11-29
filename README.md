@@ -6,7 +6,7 @@ Add travel search to **Claude**, **Codex**, **OpenClaw**, **Hermes**, or any
 MCP-compatible AI agent. Find flights, trains, package tours, hotels, and
 activities with booking links through **Aviasales**, **Travelata**,
 **Level.Travel**, **Tutu.ru**, **Tripster**, and **Sputnik8**, plus
-**Trip.com** hotel result links.
+**Trip.com** hotel result links for supported cities and a hotel homepage link otherwise.
 
 - Remote Streamable HTTP MCP — no local server to run
 - No signup, API key, or authentication required
@@ -14,7 +14,7 @@ activities with booking links through **Aviasales**, **Travelata**,
 - Read-only search — booking and payment stay on the provider's website
 
 - **Endpoint:** `https://mcp.botclaw.ru/travel`
-- **Version:** `1.6.0`
+- **Version:** `1.7.0`
 
 ## Connect
 
@@ -115,7 +115,7 @@ Find trains from Moscow to Sochi on September 15 and sort by price.
 |---|---|---|
 | Flights | Aviasales | Dated offers, passenger-aware search, and a monthly price calendar |
 | Trains | Tutu.ru | Cached schedules, indicative carriage fares, and dated result links; verify the selected date and availability on Tutu.ru |
-| Package tours | Travelata and Level.Travel | Combined tour results with hotels, meals, dates, and booking links |
+| Package tours | Travelata and Level.Travel | Combined tour results with hotels, meals, tour and hotel nights when known, and booking links |
 | Quick tour shortlists | Travelata | The cheapest current package offers in one fast provider request |
 | Hotels | Level.Travel | Hotel-only stays for the requested dates and party |
 | Activities | Tripster and Sputnik8 | Excursions, attraction tickets, and transfers from eligible sources |
